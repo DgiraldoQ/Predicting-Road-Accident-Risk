@@ -1,33 +1,38 @@
 # Road Accident Risk Prediction Using Machine Learning
 
 ## 📌 Project Description
-This project aims to predict the risk of road accidents using data related to
-road characteristics and environmental conditions, including road type,
+This project focuses on predicting the risk of road accidents using data related
+to road characteristics and environmental conditions, such as road type,
 curvature, speed limits, lighting, and weather.
 
-Data analysis and machine learning techniques are applied to identify key
-factors that influence accident risk and support decision-making related to
-road safety.
+The project follows a complete data analytics workflow, including data
+wrangling, exploratory data analysis (EDA), feature analysis, and machine
+learning modeling to identify key factors influencing traffic accidents.
 
 ## 🛠️ Technologies Used
 - Python
 - pandas, scikit-learn
 - Jupyter Notebook
-- Data analysis and visualization
+- Data analysis and data wrangling
+- Data visualization
 
 ## 📂 Project Structure
-- `cargayrevision.ipynb`: data loading, exploration, and model development
+- `DataWrangling_accidentesdetrafico.ipynb`: data cleaning, transformation, and
+  preparation of the dataset
+- `cargayrevision.ipynb`: exploratory data analysis and model development
 - `README.md`: project documentation
 
 ## 📊 Features
-- Data cleaning and exploratory data analysis (EDA)
-- Feature analysis to identify risk factors
+- Data wrangling and preprocessing
+- Exploratory data analysis (EDA)
+- Feature engineering and variable analysis
 - Machine learning model for accident risk prediction
-- Insights generation to support road safety analysis
+- Insight generation to support road safety analysis
 
 ## 🎯 Project Objective
-Demonstrate how data analytics and machine learning can be applied to a real
-world problem, focusing on traffic safety and risk assessment.
+Demonstrate the application of data analytics and machine learning techniques to
+a real-world problem, focusing on traffic safety, risk assessment, and
+data-driven decision making.
 
 ## 👤 Author
 Diego Armando Giraldo Quintero  
